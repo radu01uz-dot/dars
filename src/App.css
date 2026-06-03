@@ -1,0 +1,19 @@
+.box{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+img{
+    width: 200px;
+    height: 200px;
+}
+.card{
+    width: 200px;
+    height: 200px;
+      
+}
